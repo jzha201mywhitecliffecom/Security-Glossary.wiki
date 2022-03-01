@@ -14,3 +14,5 @@ Vulnerabilities in applications are weaknesses that hackers can take advantage o
 Exploitation:
 An exploit incidence occurs when hackers take advantage of a vulnerability in an application. Unlike vulnerabilities, which indicate that coders need to patch it, exploitations reveal that sensitive business data within the database has at least been accessed.
 (Sundar, 2015)
+*
+*By Avalie (Jiren Zhang)
