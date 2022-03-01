@@ -1,1 +1,0 @@
-Security Glossary by Avalie (Jiren Zhang)
