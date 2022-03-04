@@ -23,3 +23,15 @@ An exploit incidence occurs when hackers take advantage of a vulnerability in an
 
 *
 *By Avalie (Jiren Zhang)
+
+Examples by Alia 
+
+Availability Example: 
+An ATM is an example of data that is always available to the user, 24 hours a day, 365 days a year. Customers expect to be able to access their financial information and access it regardless of where they are or what the time may be.
+
+Vulnerability Example:
+During the creation of a new update, the developer may miss adding the code for a vital piece of the authentication function. This would leave the software vulnerable to hackers.
+
+Exploitation Example:
+Phishing scams are an example of cyber exploitation. These scams masquerade as something safe and trusted in order to get the individual to open a link from their device. Once the scammer has access to the device, they steal sensitive data, eg credit cards numbers and login credentials to name a few.
+
