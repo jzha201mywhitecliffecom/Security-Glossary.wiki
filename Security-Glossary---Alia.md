@@ -24,8 +24,8 @@ Is a document that is created in advance to help companies prepare for cybersecu
 
 
 Examples by Avalie (Jiren Zhang) :
-Encryption: hash method to encrypt password when implementing sign up functionality for applications. 
-Access Control: we give admin access to editing, deleting, adding contents, users, etc, while visitors, regular users are only able to view what’s public and their own personal data. 
-Accountability: when admin log in on an application, their actions such as deleting contents, adding users can be all traced. They would leave a footprint of their actions so that they can be held accountable if they did something they shouldn’t do. 
+* Encryption: hash method to encrypt password when implementing sign up functionality for applications. 
+* Access Control: we give admin access to editing, deleting, adding contents, users, etc, while visitors, regular users are only able to view what’s public and their own personal data. 
+* Accountability: when admin log in on an application, their actions such as deleting contents, adding users can be all traced. They would leave a footprint of their actions so that they can be held accountable if they did something they shouldn’t do. 
 
 
